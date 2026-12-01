@@ -1,0 +1,23 @@
+{
+  "model": "PyTorch neural network (Student 3)",
+  "hidden_sizes": [
+    8
+  ],
+  "dropout": 0.0,
+  "lr": 0.01,
+  "weight_decay": 0.001,
+  "batch_size": 32,
+  "final_refit_epochs": 11,
+  "cv_roc_auc_mean": 0.909,
+  "cv_accuracy_mean": 0.8429,
+  "cv_precision_mean": 0.8594,
+  "cv_recall_mean": 0.7925,
+  "cv_specificity_mean": 0.8855,
+  "cv_f1_mean": 0.8232,
+  "cv_roc_auc_sd": 0.0396,
+  "cv_accuracy_sd": 0.0544,
+  "cv_precision_sd": 0.09,
+  "cv_recall_sd": 0.0421,
+  "cv_specificity_sd": 0.0816,
+  "cv_f1_sd": 0.0572
+}

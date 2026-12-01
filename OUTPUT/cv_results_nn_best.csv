@@ -1,0 +1,2 @@
+model,hidden_sizes,dropout,lr,weight_decay,batch_size,final_refit_epochs,cv_roc_auc_mean,cv_accuracy_mean,cv_precision_mean,cv_recall_mean,cv_specificity_mean,cv_f1_mean,cv_roc_auc_sd,cv_accuracy_sd,cv_precision_sd,cv_recall_sd,cv_specificity_sd,cv_f1_sd
+PyTorch neural network (Student 3),[8],0.0,0.01,0.001,32,11,0.909,0.8429,0.8594,0.7925,0.8855,0.8232,0.0396,0.0544,0.09,0.0421,0.0816,0.0572
