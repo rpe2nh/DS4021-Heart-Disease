@@ -1,0 +1,2 @@
+model,learning_rate,max_depth,n_estimators,subsample,cv_roc_auc_mean,cv_accuracy_mean,cv_precision_mean,cv_recall_mean,cv_specificity_mean,cv_f1_mean,cv_roc_auc_sd,cv_accuracy_sd,cv_precision_sd,cv_recall_sd,cv_specificity_sd,cv_f1_sd
+Gradient Boosting (boosting),0.01,1,200,0.7,0.9024,0.8305,0.8586,0.7569,0.8932,0.8028,0.0167,0.0344,0.0518,0.068,0.042,0.0443

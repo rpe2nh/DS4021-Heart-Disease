@@ -1,0 +1,19 @@
+{
+  "model": "Gradient Boosting (boosting)",
+  "learning_rate": 0.01,
+  "max_depth": 1,
+  "n_estimators": 200,
+  "subsample": 0.7,
+  "cv_roc_auc_mean": 0.9024,
+  "cv_accuracy_mean": 0.8305,
+  "cv_precision_mean": 0.8586,
+  "cv_recall_mean": 0.7569,
+  "cv_specificity_mean": 0.8932,
+  "cv_f1_mean": 0.8028,
+  "cv_roc_auc_sd": 0.0167,
+  "cv_accuracy_sd": 0.0344,
+  "cv_precision_sd": 0.0518,
+  "cv_recall_sd": 0.068,
+  "cv_specificity_sd": 0.042,
+  "cv_f1_sd": 0.0443
+}
