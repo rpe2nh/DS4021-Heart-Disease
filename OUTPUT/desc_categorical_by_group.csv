@@ -1,0 +1,24 @@
+feature,Cramér's V,category,patients,% with disease
+sex,0.28,Female,76,25.0
+sex,0.28,Male,166,55.4
+cp,0.5,Typical angina,20,35.0
+cp,0.5,Atypical angina,39,17.9
+cp,0.5,Non-anginal pain,67,20.9
+cp,0.5,Asymptomatic,116,71.6
+fbs,0.01,≤ 120 mg/dl,206,45.6
+fbs,0.01,> 120 mg/dl,36,47.2
+restecg,0.14,Normal,125,39.2
+restecg,0.14,ST-T abnormality,3,66.7
+restecg,0.14,LV hypertrophy,114,52.6
+exang,0.43,No,166,31.3
+exang,0.43,Yes,76,77.6
+slope,0.37,Upsloping,115,27.0
+slope,0.37,Flat,108,64.8
+slope,0.37,Downsloping,19,52.6
+thal,0.54,Normal,141,23.4
+thal,0.54,Fixed defect,13,61.5
+thal,0.54,Reversible defect,86,80.2
+ca,0.52,0,142,25.4
+ca,0.52,1,52,69.2
+ca,0.52,2,31,80.6
+ca,0.52,3,15,93.3
