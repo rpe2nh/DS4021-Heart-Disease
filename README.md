@@ -20,6 +20,7 @@ All notebooks are Jupyter notebooks (Python 3). Each member ran their notebook i
 
 | Notebook | Python | Key packages | Operating system |
 |---|---|---|---|
+| Descriptive analysis (Mark) | 3.9.23 | pandas, numpy, matplotlib, seaborn | MacOS |
 | Student 1 (Alicia) | 3.12.12 | pandas, numpy, scikit-learn, matplotlib, seaborn | MacOS |
 | Student 2 (Esther) | 3.14.7 | pandas 3.1.2, numpy 2.5.5, scikit-learn 1.9.1, matplotlib 3.11.2, seaborn 0.13.2 | MacOS |
 | Student 3 (Mark) | 3.9.23 | pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch 2.8.0 | MacOS |
@@ -33,7 +34,7 @@ DS4021-Heart-Disease/
 │   ├── development_set.csv                   training set (80%)
 │   └── reporting_set.csv                     held-out reporting set (20%)
 ├── NOTEBOOKS/
-│   ├── 00_descriptive_analysis.ipynb         (to be added)
+│   ├── 00_descriptive_analysis.ipynb         exploratory visualizations + summary statistics
 │   ├── 01_student1_logreg_svm.ipynb          penalized logistic regression + SVM
 │   ├── 02_student2_ensemble_methods.ipynb    Random Forest + Gradient Boosting
 │   ├── 03_student3_neural_network.ipynb      PyTorch neural network
@@ -50,9 +51,13 @@ DS4021-Heart-Disease/
     │   gb_best_params.json, oof_predictions_rf_gb.csv, rf_hyperparameter_effects.png,
     │   gb_hyperparameter_effects.png, ensemble_confusion_matrix_roc.png,
     │   ensemble_feature_importances.png, ensemble_per_fold_metrics.png
-    └── Student 3: cv_results_nn_all_configs.csv, cv_results_nn_best.csv,
-        nn_best_params.json, nn_hyperparameter_effects.png,
-        nn_confusion_matrix_roc.png, nn_training_curves.png
+    ├── Student 3: cv_results_nn_all_configs.csv, cv_results_nn_best.csv,
+    │   nn_best_params.json, nn_hyperparameter_effects.png,
+    │   nn_confusion_matrix_roc.png, nn_training_curves.png
+    └── Descriptive: desc_summary_by_group.csv, desc_categorical_by_group.csv,
+        desc_target_distribution.png, desc_continuous_distributions.png,
+        desc_continuous_boxplots.png, desc_categorical_disease_rates.png,
+        desc_correlation_heatmap.png
 ```
 
 ### Section 3: Group member responsibilities
