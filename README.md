@@ -16,4 +16,4 @@ UCI Heart Disease dataset (Cleveland subset, 303 samples, 13 features): https://
 ## Model assignments
 - Student 1 – Alicia Yoo: Penalized logistic regression (ElasticNet) + SVM → NOTEBOOKS/01_student1_logreg_svm.ipynb
 - Student 2 – Esther Yun: Random Forest + Gradient Boosting → NOTEBOOKS/02_student2_ensemble_methods.ipynb
-- Student 3 – Mark Espiritu: PyTorch neural network → NOTEBOOKS/02_student3_neural_network.ipynb
+- Student 3 – Mark Espiritu: PyTorch neural network → NOTEBOOKS/03_student3_neural_network.ipynb
