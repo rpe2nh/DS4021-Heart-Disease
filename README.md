@@ -22,7 +22,7 @@ All notebooks are Jupyter notebooks (Python 3). Each member ran their notebook i
 |---|---|---|---|
 | Student 1 (Alicia) | 3.12.12 | pandas, numpy, scikit-learn, matplotlib, seaborn | MacOS |
 | Student 2 (Esther) | 3.14.7 | pandas 3.1.2, numpy 2.5.5, scikit-learn 1.9.1, matplotlib 3.11.2, seaborn 0.13.2 | MacOS |
-| Student 3 (Mark) | 3.9.23 | pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch 2.8.0 | macOS |
+| Student 3 (Mark) | 3.9.23 | pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch 2.8.0 | MacOS |
 
 ### Section 2: Map of documentation
 ```
