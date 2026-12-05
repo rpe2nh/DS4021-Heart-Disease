@@ -24,6 +24,7 @@ All notebooks are Jupyter notebooks (Python 3). Each member ran their notebook i
 | Student 1 (Alicia) | 3.12.12 | pandas, numpy, scikit-learn, matplotlib, seaborn | MacOS |
 | Student 2 (Esther) | 3.14.7 | pandas 3.1.2, numpy 2.5.5, scikit-learn 1.9.1, matplotlib 3.11.2, seaborn 0.13.2 | MacOS |
 | Student 3 (Mark) | 3.9.23 | pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch 2.8.0 | MacOS |
+| Final reporting evaluation (Esther) | 3.14.7 | numpy, pandas, scikit-learn', matplotlib | MacOS | 
 
 ### Section 2: Map of documentation
 ```
@@ -38,7 +39,7 @@ DS4021-Heart-Disease/
 │   ├── 01_student1_logreg_svm.ipynb          penalized logistic regression + SVM
 │   ├── 02_student2_ensemble_methods.ipynb    Random Forest + Gradient Boosting
 │   ├── 03_student3_neural_network.ipynb      PyTorch neural network
-│   ├── 04_final_reporting_evaluation.ipynb   (to be added)
+│   ├── 04_final_reporting_evaluation.ipynb   model selection using the best CV ROC-AUC + final reporting-set evaluation
 │   └── split_data.py                         creates the development/reporting split
 └── OUTPUT/
     ├── Student 1: cv_results_logreg_all_configs.csv, cv_results_svm_all_configs.csv,
@@ -54,10 +55,13 @@ DS4021-Heart-Disease/
     ├── Student 3: cv_results_nn_all_configs.csv, cv_results_nn_best.csv,
     │   nn_best_params.json, nn_hyperparameter_effects.png,
     │   nn_confusion_matrix_roc.png, nn_training_curves.png
-    └── Descriptive: desc_summary_by_group.csv, desc_categorical_by_group.csv,
-        desc_target_distribution.png, desc_continuous_distributions.png,
-        desc_continuous_boxplots.png, desc_categorical_disease_rates.png,
-        desc_correlation_heatmap.png
+    ├── Descriptive: desc_summary_by_group.csv, desc_categorical_by_group.csv,
+    │   desc_target_distribution.png, desc_continuous_distributions.png,
+    │   desc_continuous_boxplots.png, desc_categorical_disease_rates.png,
+    │   desc_correlation_heatmap.png
+    └── Final reporting evaluation: final_cv_model_comparison.csv, final_cv_model_comparison.png, 
+        final_selected_model.json, final_reporting_set_results.csv, 
+        final_reporting_set_predictions.csv, final_reporting_confusion_roc.png
 ```
 
 ### Section 3: Group member responsibilities
