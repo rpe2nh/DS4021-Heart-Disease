@@ -30,7 +30,7 @@ All notebooks are Jupyter notebooks (Python 3). Each member ran their notebook i
 ```
 DS4021-Heart-Disease/
 ├── README.md
-├── final_report.pdf                          (to be added)
+├── final_report.pdf                          Introduction, Methods, Results, and Discussion
 ├── Data/
 │   ├── development_set.csv                   training set (80%)
 │   └── reporting_set.csv                     held-out reporting set (20%)
